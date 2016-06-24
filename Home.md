@@ -1,0 +1,8 @@
+### UnityTradingCardGame
+
+Welcome to the UnityTradingCardGame wiki!
+
+A Unity C# trading card game (similar to Hearthstone)
+Refreces used
+https://github.com/bendl/Unity-TradingCards
+https://github.com/bkimminich/kata-tcg
